@@ -43,6 +43,50 @@ My goal is to create modern, responsive, and user-friendly digital experiences.
 | GitHub | Version control |
 | GitHub Pages | Free website hosting |
 
+📁 Folder Structure
+
+bishal-portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── assets/
+    ├── profile.jpg
+    └── resume.pdf
+
+💻 Run Locally
+
+Clone this repository:
+
+git clone https://github.com/yourusername/yourusername.github.io.git
+
+Open the project folder:
+
+cd yourusername.github.io
+
+Open index.html in your browser or use the VS Code Live Server extension.
+
+🌍 Deployment Using GitHub Pages
+
+Open your GitHub repository.
+
+Select Settings.
+
+Navigate to Pages.
+
+Choose Deploy from a branch.
+
+Select the main branch.
+
+Select /(root).
+
+Click Save.
+
+Your portfolio will be available at:
+
+https://yourusername.github.io
 
 ## 📂 Featured Projects
 
