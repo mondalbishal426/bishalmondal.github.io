@@ -1,139 +1,127 @@
-# 🚀 Personal Portfolio Website
+# ✨ Bishal Mondal | Personal Portfolio
 
-### Hi, I'm Bishal Mondal 👋
-**Aspiring Full Stack Web Developer | Frontend Developer**
+![Portfolio](https://img.shields.io/badge/Portfolio-Web%20Developer-8B5CF6)
+![HTML](https://img.shields.io/badge/HTML5-Frontend-orange)
+![CSS](https://img.shields.io/badge/CSS3-Design-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-Interactive-yellow)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
-Welcome to my personal portfolio repository! This website showcases my skills, projects, technical knowledge, and passion for web development.
+## 👋 About This Project
 
-I created this portfolio to present my work professionally and connect with clients, recruiters, and developers.
+Welcome to my personal developer portfolio!
 
----
+This portfolio is designed to showcase my web development skills, projects, technical knowledge, and professional journey.
 
-## 🌐 Live Website
+My goal is to create modern, responsive, and user-friendly digital experiences.
 
-**Portfolio:** https://yourusername.github.io
+## 🌐 Live Portfolio
 
----
+**Visit Website:** https://yourusername.github.io
 
-## ✨ Features
+## 🚀 Features
 
-- Modern and professional dark-themed design.
-- Fully responsive layout for mobile, tablet, and desktop.
-- Attractive homepage with introduction.
-- About Me section.
-- Technical skills showcase.
-- Featured projects section.
-- Contact and social media links.
-- Smooth scrolling and animations.
-- Mobile-friendly navigation menu.
+- Modern premium dark-themed design
+- Fully responsive website layout
+- Professional hero section
+- About Me and career information
+- Technical skills showcase
+- Development services section
+- Featured project gallery
+- Contact and social media links
+- Mobile navigation menu
+- Smooth scrolling and reveal animations
+- Resume download section
 
----
+## 🛠️ Technologies
 
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
 | HTML5 | Website structure |
-| CSS3 | Styling and responsive design |
+| CSS3 | Styling and responsive layouts |
 | JavaScript | Interactive functionality |
-| GitHub | Source code management |
-| GitHub Pages | Website hosting |
+| Google Fonts | Typography |
+| GitHub | Version control |
+| GitHub Pages | Free website hosting |
 
----
-
-## 📂 Project Structure
+## 📁 Folder Structure
 
 ```text
-Portfolio/
+bishal-portfolio/
 │
 ├── index.html
+├── style.css
+├── script.js
 ├── README.md
 │
 └── assets/
-    └── images/
+    ├── profile.jpg
+    └── resume.pdf
 ```
 
----
+## 💻 Run Locally
 
-## 💻 Projects
-
-### 1. Personal Portfolio Website
-A professional portfolio website to showcase my profile, skills, and projects.
-
-**Technologies:** HTML, CSS, JavaScript.
-
-### 2. Task Management System
-A web application designed to organize and manage daily tasks.
-
-**Technologies:** React, Node.js, Express, MongoDB.
-
-### 3. Weather Application
-A weather application that displays weather information using an API.
-
-**Technologies:** HTML, CSS, JavaScript, API.
-
-### 4. E-commerce Website
-A modern online shopping interface with product displays and responsive layouts.
-
-**Technologies:** React, JavaScript, CSS.
-
----
-
-## ⚙️ How to Run Locally
-
-1. Clone this repository:
+Clone this repository:
 
 ```bash
 git clone https://github.com/yourusername/yourusername.github.io.git
 ```
 
-2. Open the project folder.
+Open the project folder:
 
-3. Open `index.html` in your browser.
+```bash
+cd yourusername.github.io
+```
 
-You can also use the Live Server extension in Visual Studio Code.
+Open `index.html` in your browser or use the VS Code Live Server extension.
 
----
-
-## 🚀 Deployment
-
-This website is hosted using GitHub Pages.
-
-To deploy:
+## 🌍 Deployment Using GitHub Pages
 
 1. Open your GitHub repository.
-2. Navigate to Settings.
-3. Select Pages.
+2. Select Settings.
+3. Navigate to Pages.
 4. Choose Deploy from a branch.
-5. Select `main` and `/(root)`.
-6. Click Save.
+5. Select the `main` branch.
+6. Select `/(root)`.
+7. Click Save.
 
-Your website will be available at:
+Your portfolio will be available at:
 
-`https://yourusername.github.io`
+https://yourusername.github.io
 
----
+## 📂 Featured Projects
 
-## 📬 Contact Me
+### 1. Personal Portfolio
+A professional website to showcase my profile, skills and work.
 
-I'm interested in web development projects, collaborations, internships, and professional opportunities.
+### 2. Task Management System
+A web application for organizing and managing daily tasks.
+
+### 3. Weather Application
+A weather application using an external weather API.
+
+### 4. E-commerce Website
+An online shopping interface with modern responsive design.
+
+## 📬 Contact
+
+I'm interested in web development projects, collaborations, internships and professional opportunities.
 
 - **GitHub:** https://github.com/yourusername
-- **LinkedIn:** https://www.linkedin.com/in/yourusername/
+- **LinkedIn:** https://linkedin.com/in/yourusername
 - **Email:** your-email@example.com
 
----
+## 🎯 My Goal
 
-## 🎯 Career Goal
-
-My goal is to become a skilled Full Stack Web Developer by continuously learning new technologies and building real-world applications.
-
----
+To become a professional Full Stack Web Developer and build innovative digital solutions through continuous learning and practical experience.
 
 ## ⭐ Support
 
-If you like my portfolio, feel free to explore my repositories and give them a star!
+Thank you for visiting my portfolio repository!
 
-**Thank you for visiting my portfolio!**
+If you like my work, feel free to explore my projects and star this repository.
+
+---
+
+**Designed and developed by Bishal Mondal.**
 
 © 2026 Bishal Mondal. All Rights Reserved.
