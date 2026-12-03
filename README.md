@@ -16,7 +16,7 @@ My goal is to create modern, responsive, and user-friendly digital experiences.
 
 ## 🌐 Live Portfolio
 
-**Visit Website:** https://yourusername.github.io
+**Visit Website:** https://bishalmondal.github.io
 
 ## 🚀 Features
 
@@ -43,50 +43,6 @@ My goal is to create modern, responsive, and user-friendly digital experiences.
 | GitHub | Version control |
 | GitHub Pages | Free website hosting |
 
-## 📁 Folder Structure
-
-```text
-bishal-portfolio/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-│
-└── assets/
-    ├── profile.jpg
-    └── resume.pdf
-```
-
-## 💻 Run Locally
-
-Clone this repository:
-
-```bash
-git clone https://github.com/yourusername/yourusername.github.io.git
-```
-
-Open the project folder:
-
-```bash
-cd yourusername.github.io
-```
-
-Open `index.html` in your browser or use the VS Code Live Server extension.
-
-## 🌍 Deployment Using GitHub Pages
-
-1. Open your GitHub repository.
-2. Select Settings.
-3. Navigate to Pages.
-4. Choose Deploy from a branch.
-5. Select the `main` branch.
-6. Select `/(root)`.
-7. Click Save.
-
-Your portfolio will be available at:
-
-https://yourusername.github.io
 
 ## 📂 Featured Projects
 
@@ -106,9 +62,9 @@ An online shopping interface with modern responsive design.
 
 I'm interested in web development projects, collaborations, internships and professional opportunities.
 
-- **GitHub:** https://github.com/yourusername
-- **LinkedIn:** https://linkedin.com/in/yourusername
-- **Email:** your-email@example.com
+- **GitHub:** https://github.com/mondalbishal426
+- **LinkedIn:** [https://linkedin.com/in/yourusername](https://www.linkedin.com/in/bishal-mondal-08a915316?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Email:** mondalbishal426@gmail.com
 
 ## 🎯 My Goal
 
