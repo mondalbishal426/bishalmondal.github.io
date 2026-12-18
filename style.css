@@ -226,3 +226,35 @@ button { font: inherit; }
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
     .reveal { opacity: 1; transform: none; }
 }
+/* TaskFlow dashboard screenshots */
+.project-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 18px;
+    background: #10172a;
+}
+
+.taskflow-screenshot {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.taskflow-screenshot:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .taskflow-screenshot {
+        height: auto;
+    }
+}
